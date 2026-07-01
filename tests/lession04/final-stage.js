@@ -15,7 +15,3 @@ console.log("Tổng cộng: ",count + " " + "cặp")
 }
 
 findPairsDivisibleBy17();
-
-//cho vào 1 mảng
-//thêm 1 mảng đảo ngược
-//nếu value mang1 != value mang 2 && key == value => count
